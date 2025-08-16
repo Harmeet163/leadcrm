@@ -1,0 +1,968 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LeadCRM Banner</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="/css/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+  </head>
+
+  <body>
+<!-- header -->
+<nav class="bg-white border-b border-gray-200 fixed top-0 left-0 w-full z-50">
+  <div class="max-w-8xl mx-auto px-6 sm:px-6 lg:px-8">
+    <div class="flex justify-between h-16 items-center">
+      <!-- Left: Logo -->
+      <div class="flex items-center">
+        <img src="./image/logo.png" alt="Logo" class="h-14 w-auto" />
+      </div>
+
+      <!-- Right Buttons (hidden on mobile) -->
+      <div class="hidden md:flex items-center gap-3">
+        <div class="hidden md:flex items-center gap-12 mx-6">
+          <ul class="flex items-center gap-6 text-sm font-medium text-black">
+            <li class="flex items-center gap-1 cursor-pointer navhead text-base">
+              Product <i class="fa-solid fa-chevron-down text-xs"></i>
+            </li>
+            <li class="cursor-pointer navhead text-base">Pricing</li>
+            <li class="flex items-center gap-1 cursor-pointer navhead text-base">
+              Resources <i class="fa-solid fa-chevron-down text-xs"></i>
+            </li>
+            <li class="flex items-center gap-1 cursor-pointer navhead text-base">
+              Company <i class="fa-solid fa-chevron-down text-xs"></i>
+            </li>
+          </ul>
+        </div>
+
+        <button
+          class="bg-[#2D96BC] hover:bg-sky-600 text-white px-4 py-2 rounded transition text-sm"
+        >
+          Get Your Free Account
+        </button>
+        <button
+          class="flex items-center gap-1 border border-[#2D96BC] text-[#2D96BC] px-4 py-2 rounded transition text-sm"
+        >
+          <i class="fa-solid fa-right-to-bracket"></i> Login
+        </button>
+      </div>
+
+      <!-- Mobile Menu Button -->
+      <div class="md:hidden">
+        <button id="mobile-menu-button" class="text-gray-700 focus:outline-none">
+          <i class="fa-solid fa-bars text-xl"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mobile Menu -->
+  <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-200 px-4 pb-4">
+    <ul class="flex flex-col gap-4 py-4 text-black font-medium">
+      <li class="flex items-center justify-between cursor-pointer">
+        Product <i class="fa-solid fa-chevron-down text-xs"></i>
+      </li>
+      <li>Pricing</li>
+      <li class="flex items-center justify-between cursor-pointer">
+        Resources <i class="fa-solid fa-chevron-down text-xs"></i>
+      </li>
+      <li class="flex items-center justify-between cursor-pointer">
+        Company <i class="fa-solid fa-chevron-down text-xs"></i>
+      </li>
+    </ul>
+    <div class="flex flex-col gap-3">
+      <button class="bg-[#2D96BC] hover:bg-sky-600 text-white px-4 py-2 rounded transition text-sm">
+        Get Your Free Account
+      </button>
+      <button class="flex items-center gap-1 border border-[#2D96BC] text-[#2D96BC] px-4 py-2 rounded transition text-sm">
+        <i class="fa-solid fa-right-to-bracket"></i> Login
+      </button>
+    </div>
+  </div>
+</nav>
+
+<!-- hero -->
+  <section
+      class="w-full px-4 sm:px-8 md:px-12 py-10 text-center bg-no-repeat bg-center bg-cover mt-14 lg:mt-12"
+      style="background-image: url('./image/svg/heroback.svg')"
+    >
+      <!-- Top Badge -->
+      <div
+        class="inline-block px-4 py-1 bg-white shadow rounded-full border border-gray-200 text-gray-700 text-sm mb-6"
+      >
+        <span>🚀 Thousands of Professionals using LeadCRM</span>
+      </div>
+
+      <!-- Heading -->
+      <h1
+        class="text-3xl sm:text-3xl md:text-4xl font-bold text-gray-900 leading-tight herotitle"
+      >
+        LinkedIn CRM Integration <br />
+        <span class="text-black">Capture, Sync and Enrich in</span>
+        <span class="relative inline-block text-[#2D96BC]">
+          Both Ways
+          <img src="./image/svg/cut.svg" alt="Chrome" class="w-48 h-6" />
+        </span>
+      </h1>
+
+      <!-- Description -->
+      <p class="text-[#363636] mt-4 max-w-3xl mx-auto text-xs sm:text-base">
+        Automatically sync LinkedIn prospects to your CRM and overlay existing
+        <br />CRM contacts on LinkedIn profiles. Complete bi-directional
+        integration with<br />
+        HubSpot, Salesforce, and Pipedrive.
+      </p>
+
+      <!-- Works with section -->
+      <div
+        class="mt-8 flex items-center w-fit mx-auto gap-2 lg:gap-4 rounded-full px-4 py-2"
+        style="
+          background: linear-gradient(
+            90.37deg,
+            #5ed3ff -12.35%,
+            #6ec6fe 0.67%,
+            #eb65f4 100.24%,
+            #fd58f2 114.28%
+          );
+        "
+      >
+        <span class="text-gray-800 font-medium">Works with:</span>
+
+        <div class="flex items-center gap-4">
+          <img
+            src="./image/extra/h1.png"
+            alt="HubSpot"
+            class="w-12 h-12 rounded-full object-contain"
+          />
+          <img
+            src="./image/extra/h2.png"
+            alt="Pipedrive"
+            class="w-12 h-12 rounded-full object-contain"
+          />
+          <img
+            src="./image/extra/h3.png"
+            alt="Salesforce"
+            class="w-12 h-12 rounded-full object-contain"
+          />
+        </div>
+      </div>
+
+      <!-- Ratings -->
+      <div
+        class="mt-8 flex flex-col sm:flex-row justify-center items-center gap-6"
+      >
+        <div class="flex items-center gap-2">
+          <img src="image/extra/he-1.png" alt="Chrome" class="w-10 h-10" />
+          <div class="text-[#C58920] leading-none flex text-xs gap-1">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+          </div>
+          <span class="text-gray-700 font-medium">5/5</span>
+        </div>
+        <div class="flex items-center gap-2">
+          <img src="./image/extra/he-2.png" alt="Telegram" class="w-10 h-10" />
+          <div class="text-[#C58920] leading-none flex text-xs gap-1">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+          </div>
+          <span class="text-gray-700 font-medium">5/5</span>
+        </div>
+      </div>
+
+      <!-- Buttons -->
+      <div class="mt-8 flex flex-col sm:flex-row justify-center gap-4">
+        <!-- Chrome Web Store Button -->
+        <a
+          href="#"
+          class="bg-gray-800 text-white px-4 py-2 rounded-full flex items-center gap-3 text-sm hover:bg-gray-900 transition"
+        >
+          <div class="flex flex-col leading-tight">
+            <span class="text-xs text-start">Available in</span>
+            <span class="text-sm font-semibold">Chrome Web Store</span>
+          </div>
+          <img src="./image/svg/chrome.svg" alt="Chrome" class="w-6 h-6" />
+        </a>
+        <a
+          href="#"
+          class="inline-block bg-[#B3FC6A] hover:bg-[#a0f05f] transition-colors text-black font-semibold py-3 px-6 rounded-lg shadow"
+        >
+          Get a Free Trial Now!
+        </a>
+      </div>
+    </section>
+
+
+    <!-- slider -->
+    <div class="w-full max-w-8xl mx-auto space-y-12 lg:px-12 px-2 relative">
+      <div class="relative overflow-hidden bg-white py-4">
+        <div
+          class="absolute left-0 top-0 h-full w-16 z-10 pointer-events-none"
+        ></div>
+        <div
+          class="absolute right-0 top-0 h-full w-16 z-10 pointer-events-none"
+        ></div>
+
+        <div
+          class="inline-flex scroll-right whitespace-nowrap items-center gap-8 lg:gap-12"
+        >
+          <img src="./image/slider/s1.png" class="h-6 lg:h-10 object-contain" />
+          <img src="./image/slider/s2.png" class="h-6 lg:h-10 object-contain" />
+          <img src="./image/slider/s4.png" class="h-6 lg:h-10 object-contain" />
+          <img src="./image/slider/s5.png" class="h-6 lg:h-10 object-contain" />
+
+          <img src="./image/slider/s1.png" class="h-6 lg:h-10 object-contain" />
+          <img src="./image/slider/s2.png" class="h-6 lg:h-10 object-contain" />
+          <img src="./image/slider/s4.png" class="h-6 lg:h-10 object-contain" />
+          <img src="./image/slider/s5.png" class="h-6 lg:h-10 object-contain" />
+
+          <img src="./image/slider/s1.png" class="h-6 lg:h-10 object-contain" />
+          <img src="./image/slider/s2.png" class="h-6 lg:h-10 object-contain" />
+          <img src="./image/slider/s4.png" class="h-6 lg:h-10 object-contain" />
+          <img src="./image/slider/s5.png" class="h-6 lg:h-10 object-contain" />
+        </div>
+      </div>
+    </div>
+
+    <!-- Every -->
+    <div class="max-w-8xl mx-auto lg:px-12 px-2 py-10 text-center">
+      <!-- Heading -->
+      <h2 class="text-2xl md:text-3xl font-semibold pageheader mb-3">
+        Every LinkedIn Prospector faces these daily challenges
+      </h2>
+
+      <div
+        class="flex flex-col md:flex-row items-center justify-center w-full mx-auto px-5 h-full py-5"
+      >
+        <!-- Left Section -->
+        <div class="flex-1 flex justify-center items-center">
+          <img
+            src="/image/extra/ev-3.png"
+            alt="Left Content"
+            class="w-full object-cover"
+          />
+        </div>
+
+        <!-- VS Divider -->
+        <!-- Desktop (Vertical Divider) -->
+        <div class="hidden md:flex flex-col items-center mx-4">
+          <div class="w-px h-96 bg-gray-300"></div>
+          <span class="text-black font-bold my-2 py-3">VS</span>
+          <div class="w-px h-96 bg-gray-300"></div>
+        </div>
+
+        <!-- Mobile (Horizontal Divider) -->
+        <div class="flex md:hidden items-center my-4 w-full">
+          <div class="flex-1 h-px bg-gray-300"></div>
+          <span class="mx-2 text-black font-bold">VS</span>
+          <div class="flex-1 h-px bg-gray-300"></div>
+        </div>
+
+        <!-- Right Section -->
+        <div class="flex-1 flex justify-center items-center">
+          <img
+            src="/image/extra/ev-2.png"
+            alt="Right Content"
+            class="w-full object-cover"
+          />
+        </div>
+      </div>
+
+      <!-- Button -->
+      <div class="mt-8">
+        <a
+          href="#"
+          class="inline-block bg-[#B3FC6A] hover:bg-[#a0f05f] transition-colors text-black font-semibold py-3 px-6 rounded-lg shadow"
+        >
+          Lets Integrate your CRM Now!
+        </a>
+
+        <div class="relative hidden lg:flex">
+          <img
+            src="/image/svg/save.svg"
+            alt="LeadCRM Icon"
+            class="absolute -top-24 right-0 lg:right-[30%] w-36 h-36"
+          />
+        </div>
+      </div>
+    </div>
+
+    <!-- Works -->
+    <section
+      class="max-w-8xl mx-auto lg:px-12 px-3 py-5 text-center bg-[#EAEFFA]"
+    >
+      <!-- Heading -->
+      <div class="text-start mb-12">
+        <h2 class="text-2xl md:text-3xl font-semibold pageheader mb-3">
+          How it Works
+        </h2>
+
+        <p class="text-gray-500 mt-2">
+          From setup to success in
+          <span class="font-semibold">4 simple steps</span>
+        </p>
+      </div>
+
+      <!-- Steps -->
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-10 mx-2">
+        <!-- Step 1 -->
+        <div
+          class="bg-white shadow-lg rounded-xl border relative overflow-hidden transform transition-all duration-300 hover:shadow-2xl hover:-translate-y-2 hover:scale-105"
+        >
+          <img
+            src="/image/extra/work-1.png"
+            alt="Step 1"
+            class="w-full object-contain transition-transform duration-300 hover:scale-110"
+          />
+        </div>
+
+        <!-- Step 2 -->
+        <div
+          class="bg-white shadow-lg rounded-xl border relative overflow-hidden transform transition-all duration-300 hover:shadow-2xl hover:-translate-y-2 hover:scale-105"
+        >
+          <img
+            src="/image/extra/work-2.png"
+            alt="Step 1"
+            class="w-full object-contain"
+          />
+        </div>
+
+        <!-- Step 3 -->
+        <div
+          class="bg-white shadow-lg rounded-xl border relative overflow-hidden transform transition-all duration-300 hover:shadow-2xl hover:-translate-y-2 hover:scale-105"
+        >
+          <img
+            src="/image/extra/work-3.png"
+            alt="Step 1"
+            class="w-full object-contain"
+          />
+        </div>
+
+        <!-- Step 4 -->
+        <div
+          class="bg-white shadow-lg rounded-xl border relative overflow-hidden transform transition-all duration-300 hover:shadow-2xl hover:-translate-y-2 hover:scale-105"
+        >
+          <img
+            src="/image/extra/work-4.png"
+            alt="Step 1"
+            class="w-full object-contain"
+          />
+        </div>
+      </div>
+
+      <!-- Button -->
+      <div class="text-center mt-16">
+        <a
+          href="#"
+          class="inline-block bg-[#B3FC6A] hover:bg-[#a0f05f] transition-colors text-black font-semibold py-3 px-6 rounded-lg shadow"
+        >
+          Try LeadCRM Now →
+        </a>
+      </div>
+    </section>
+
+    <!-- Complete -->
+     <div>
+       <div class="relative flex  mb-2 mt-4 lg:mt-9">
+      <img
+        src="/image/svg/hello.svg"
+        alt="LeadCRM Icon"
+        class="absolute -top-6 left-0 w-14 h-14 md:w-20 md:h-20 object-contain"
+      />
+    </div>
+    <!-- Wrapper -->
+    <div class="max-w-8xl mx-auto lg:px-12 px-6 py-10 text-center">
+      <!-- Top Icon (Always Centered) -->
+
+      <!-- Top Icon (Always Centered) -->
+
+      <!-- Heading -->
+      <h2 class="text-2xl md:text-3xl font-semibold pageheader mb-3">
+        Complete LinkedIn Sales Solutions
+      </h2>
+
+      <!-- Description -->
+      <p class="text-gray-600 max-w-2xl mx-auto leading-relaxed px-2">
+        Everything you need for professional LinkedIn prospecting
+      </p>
+
+      <nav class="max-w-7xl mx-auto mt-6">
+        <div
+          id="tabs"
+          class="relative flex items-center lg:gap-20 lg:px-6 gap-8 px-0 overflow-x-auto border-b border-gray-200 pb-2"
+        >
+          <!-- sliding underline -->
+          <div
+            id="active-underline"
+            class="absolute bottom-0 h-1.5 bg-black rounded-full transition-all duration-300 ease-out"
+          ></div>
+
+          <button
+            class="tab-btn flex items-center gap-2 py-2 px-4 rounded-lg whitespace-nowrap font-normal gg data-[active=true]:font-semibold data-[active=true]:text-[#090F4E] transition"
+            data-target="#tab-enrichment"
+            data-active="true"
+          >
+            <img src="./image/svg/bb1.svg" class="w-7 h-7" alt="" />
+            CRM Data Enrichment
+          </button>
+
+          <button
+            class="tab-btn flex items-center gap-2 py-2 px-4 rounded-lg whitespace-nowrap font-normal gg data-[active=true]:font-semibold data-[active=true]:text-[#090F4E] transition"
+            data-target="#tab-sync"
+          >
+            <img src="./image/svg/bb2.svg" class="w-7 h-7" alt="" />
+            CRM Data Sync
+          </button>
+
+          <button
+            class="tab-btn flex items-center gap-2 py-2 px-4 rounded-lg whitespace-nowrap font-normal gg data-[active=true]:font-semibold data-[active=true]:text-[#090F4E] transition"
+            data-target="#tab-bulk"
+          >
+            <img src="./image/svg/bb3.svg" class="w-7 h-7" alt="" />
+            Bulk Export & Enrichment
+          </button>
+
+          <button
+            class="tab-btn flex items-center gap-2 py-2 px-4 rounded-lg whitespace-nowrap font-normal gg data-[active=true]:font-semibold data-[active=true]:text-[#090F4E] transition"
+            data-target="#tab-ai"
+          >
+            <img src="./image/svg/bb4.svg" class="w-7 h-7" alt="" />
+            AI Productivity
+          </button>
+        </div>
+      </nav>
+
+      <!-- Small note -->
+
+      <!-- CONTENT PANELS -->
+      <main class="max-w-6xl mx-auto px-4 md:px-6 mt-6 mb-16">
+        <p class="text-start text-gray-600 my-4">
+          It’s hard to find the accurate contact data for every prospects by
+          <span
+            class="inline-block bg-red-100 text-red-600 px-2 py-0.5 rounded text-xs align-middle"
+            >Incomplete Data</span
+          >
+        </p>
+        <!-- TAB 1: CRM Data Enrichment -->
+        <section
+          id="tab-enrichment"
+          class="tab-panel grid md:grid-cols-2 gap-6"
+        >
+          <!-- Left side -->
+          <div
+            class="bg-blue-50 rounded-xl p-5 flex items-center justify-center"
+          >
+            <img
+              src="./image/extra/crm-1.png"
+              alt="Left Image"
+              class="rounded-xl object-cover"
+            />
+          </div>
+
+          <!-- Right side -->
+          <div
+            class="bg-white rounded-xl p-5 shadow flex items-center justify-center"
+          >
+            <img
+              src="./image/extra/crm-3.png"
+              alt="Right Image"
+              class="rounded-xl object-cover"
+            />
+          </div>
+        </section>
+
+        <!-- TAB 2 -->
+        <section id="tab-sync" class="tab-panel hidden">
+          <div
+            class="rounded-xl border border-dashed p-8 text-center text-gray-600"
+          >
+            <p class="text-lg font-semibold">CRM Data Sync</p>
+            <p class="text-sm mt-1">
+              Demo content placeholder. Click the first tab to see the full
+              layout.
+            </p>
+          </div>
+        </section>
+
+        <!-- TAB 3 -->
+        <section id="tab-bulk" class="tab-panel hidden">
+          <div
+            class="rounded-xl border border-dashed p-8 text-center text-gray-600"
+          >
+            <p class="text-lg font-semibold">Bulk Export &amp; Enrichment</p>
+            <p class="text-sm mt-1">Demo content placeholder.</p>
+          </div>
+        </section>
+
+        <!-- TAB 4 -->
+        <section id="tab-ai" class="tab-panel hidden">
+          <div
+            class="rounded-xl border border-dashed p-8 text-center text-gray-600"
+          >
+            <p class="text-lg font-semibold">AI Productivity</p>
+            <p class="text-sm mt-1">Demo content placeholder.</p>
+          </div>
+        </section>
+      </main>
+      
+    </div>
+     </div>
+
+    <!-- testitmoal -->
+     <section class="py-12 px-4">
+      <div class="max-w-7xl mx-auto">
+        <h2 class="text-2xl md:text-3xl font-semibold pageheader mb-3">
+          What people are saying about LeadCRM
+        </h2>
+
+        <div class="relative">
+          <!-- NAV -->
+          <div class="absolute -top-12 right-0 flex gap-3 z-10">
+            <button
+              id="prevBtn"
+              class="w-9 h-9 grid place-items-center rounded-full border border-slate-300 hover:bg-slate-100 active:scale-95 transition"
+            >
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                <path
+                  d="M15 18l-6-6 6-6"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </button>
+            <button
+              id="nextBtn"
+              class="w-9 h-9 grid place-items-center rounded-full bg-[#0d0d36] text-white hover:opacity-90 active:scale-95 transition"
+            >
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                <path
+                  d="M9 6l6 6-6 6"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </button>
+          </div>
+
+          <!-- VIEWPORT -->
+          <div id="carousel-viewport" class="overflow-hidden">
+            <div
+              id="carousel-track"
+              class="flex gap-6 transition-transform duration-500 ease-out mt-6"
+            >
+              <!-- CARD TEMPLATE -->
+              <!-- CARD 1 -->
+              <article
+                class="bg-[#F9F0F8] border border-violet-100 rounded-2xl shadow-sm p-6 flex flex-col flex-none w-full md:w-[calc(33.333%-16px)]"
+              >
+                <p class="text-sm leading-relaxed mb-4">
+                  “Reliable Data Sync I’ve only had to refresh the extension a
+                  couple of times. The multi-contact enrichment is still a huge
+                  plus, and support is very responsive.”
+                </p>
+                <div class="flex items-center gap-2 mb-4">
+                 
+                  <div class="text-black leading-none flex gap-1">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                  </div>
+                </div>
+                <div class="border-t pt-4 flex items-center gap-3 mt-auto">
+                  <img
+                    src="./image/slider/G1.png"
+                    alt="David"
+                    class="w-9 h-9 rounded-full object-cover"
+                  />
+                  <div>
+                    <h4 class="font-semibold text-sm">David Fincher</h4>
+                    <p class="text-xs text-slate-500">On Capterra</p>
+                  </div>
+                </div>
+              </article>
+              
+
+              <!-- CARD 2 -->
+              <article
+                class="bg-[#F9F0F8] border border-violet-100 rounded-2xl shadow-sm p-6 flex flex-col flex-none w-full md:w-[calc(33.333%-16px)]"
+              >
+                <p class="text-sm leading-relaxed mb-4">
+                  My experience with LeadCRM has been excellent. It has
+                  streamlined my workflow, improved lead tracking, and made
+                  follow-ups more efficient. The responsive customer support is
+                  a big plus. Highly recommend it for reliable lead management!
+                </p>
+                <div class="flex items-center gap-2 mb-4">
+                  
+                  <div class="text-black leading-none flex gap-1">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                  </div>
+                </div>
+                <div class="border-t pt-4 flex items-center gap-3 mt-auto">
+                  <img
+                    src="./image/slider/G2.png"
+                    alt="Lillian"
+                    class="w-9 h-9 rounded-full object-cover"
+                  />
+                  <div>
+                    <h4 class="font-semibold text-sm">Lillian Williams</h4>
+                    <p class="text-xs text-slate-500">On Capterra</p>
+                  </div>
+                </div>
+              </article>
+
+              <!-- CARD 3 -->
+              <article
+                class="bg-[#F9F0F8] border border-violet-100 rounded-2xl shadow-sm p-6 flex flex-col flex-none w-full md:w-[calc(33.333%-16px)]"
+              >
+                <p class="text-sm leading-relaxed mb-4">
+                  “Reliable Data Sync I’ve only had to refresh the extension a
+                  couple of times. The multi-contact enrichment is still a huge
+                  plus, and support is very responsive.”
+                </p>
+                <div class="flex items-center gap-2 mb-4">
+                  <div class="text-black leading-none flex gap-1">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                  </div>
+                </div>
+                <div class="border-t pt-4 flex items-center gap-3 mt-auto">
+                  <img
+                    src="./image/slider/G3.png"
+                    alt="David"
+                    class="w-9 h-9 rounded-full object-cover"
+                  />
+                  <div>
+                    <h4 class="font-semibold text-sm">David Fincher</h4>
+                    <p class="text-xs text-slate-500">On Capterra</p>
+                  </div>
+                </div>
+              </article>
+
+              <!-- CARD 1 -->
+              <article
+                class="bg-[#F9F0F8] border border-violet-100 rounded-2xl shadow-sm p-6 flex flex-col flex-none w-full md:w-[calc(33.333%-16px)]"
+              >
+                <p class="text-sm leading-relaxed mb-4">
+                  “Reliable Data Sync I’ve only had to refresh the extension a
+                  couple of times. The multi-contact enrichment is still a huge
+                  plus, and support is very responsive.”
+                </p>
+                <div class="flex items-center gap-2 mb-4">
+                 
+                  <div class="text-black leading-none flex gap-1">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                  </div>
+                </div>
+                <div class="border-t pt-4 flex items-center gap-3 mt-auto">
+                  <img
+                    src="./image/slider/G1.png"
+                    alt="David"
+                    class="w-9 h-9 rounded-full object-cover"
+                  />
+                  <div>
+                    <h4 class="font-semibold text-sm">David Fincher</h4>
+                    <p class="text-xs text-slate-500">On Capterra</p>
+                  </div>
+                </div>
+              </article>
+              
+
+              <!-- CARD 2 -->
+              <article
+                class="bg-[#F9F0F8] border border-violet-100 rounded-2xl shadow-sm p-6 flex flex-col flex-none w-full md:w-[calc(33.333%-16px)]"
+              >
+                <p class="text-sm leading-relaxed mb-4">
+                  My experience with LeadCRM has been excellent. It has
+                  streamlined my workflow, improved lead tracking, and made
+                  follow-ups more efficient. The responsive customer support is
+                  a big plus. Highly recommend it for reliable lead management!
+                </p>
+                <div class="flex items-center gap-2 mb-4">
+                  
+                  <div class="text-black leading-none flex gap-1">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                  </div>
+                </div>
+                <div class="border-t pt-4 flex items-center gap-3 mt-auto">
+                  <img
+                    src="./image/slider/G2.png"
+                    alt="Lillian"
+                    class="w-9 h-9 rounded-full object-cover"
+                  />
+                  <div>
+                    <h4 class="font-semibold text-sm">Lillian Williams</h4>
+                    <p class="text-xs text-slate-500">On Capterra</p>
+                  </div>
+                </div>
+              </article>
+
+              <!-- CARD 3 -->
+              <article
+                class="bg-[#F9F0F8] border border-violet-100 rounded-2xl shadow-sm p-6 flex flex-col flex-none w-full md:w-[calc(33.333%-16px)]"
+              >
+                <p class="text-sm leading-relaxed mb-4">
+                  “Reliable Data Sync I’ve only had to refresh the extension a
+                  couple of times. The multi-contact enrichment is still a huge
+                  plus, and support is very responsive.”
+                </p>
+                <div class="flex items-center gap-2 mb-4">
+                  <div class="text-black leading-none flex gap-1">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                  </div>
+                </div>
+                <div class="border-t pt-4 flex items-center gap-3 mt-auto">
+                  <img
+                    src="./image/slider/G3.png"
+                    alt="David"
+                    class="w-9 h-9 rounded-full object-cover"
+                  />
+                  <div>
+                    <h4 class="font-semibold text-sm">David Fincher</h4>
+                    <p class="text-xs text-slate-500">On Capterra</p>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Supported  -->
+    <div>
+      <div class="max-w-8xl mx-auto lg:px-12 px-6 py-10 text-center">
+        <!-- Top Icon (Always Centered) -->
+        <div class="relative flex lg:mb-6 mb-2">
+          <img
+            src="/image/svg/our.svg"
+            alt="LeadCRM Icon"
+            class="absolute -top-12 right-0 lg:right-[34%] w-14 h-14 md:w-20 md:h-20 object-contain"
+          />
+        </div>
+
+        <!-- Heading -->
+        <h2 class="text-2xl md:text-3xl font-semibold pageheader mb-3">
+          Our Supported LeadCRM
+        </h2>
+
+        <!-- Description -->
+        <p class="text-gray-600 max-w-2xl mx-auto leading-relaxed px-2">
+          LeadCRM provides Native Integrations with popular CRM tools to make
+          the most out of your LinkedIn prospecting. We don’t want you to miss
+          any revenue opportunity on the internet!
+        </p>
+
+        <!-- Blue Box -->
+        <div class="mt-8 px-0 sm:px-4 relative overflow-hidden">
+          <img
+            src="/image/extra/ne.png"
+            alt="LeadCRM Preview"
+            class="rounded-lg w-full h-auto object-contain sm:object-cover"
+          />
+        </div>
+
+        <!-- Button -->
+        <div class="mt-8">
+          <a
+            href="#"
+            class="inline-block bg-[#B3FC6A] hover:bg-[#a0f05f] transition-colors text-black font-semibold py-3 px-6 rounded-lg shadow"
+          >
+            Lets Integrate your CRM Now!
+          </a>
+        </div>
+      </div>
+
+      <div class="relative hidden lg:flex lg:mt-12">
+        <img
+          src="/image/svg/can.svg"
+          alt="LeadCRM Icon"
+          class="absolute -top-12 right-0 w-14 h-14 md:w-20 md:h-20 object-contain"
+        />
+      </div>
+    </div>
+
+    <!-- Join Thousands -->
+    <div class="max-w-8xl mx-auto lg:px-12 px-6 py-8 text-center bg-[#EAEFFA] mb-6">
+      <!-- Heading -->
+      <h2 class="text-2xl md:text-3xl font-semibold pageheader text-start">
+        Join Thousands of Professionals Using
+        <span class="text-[#090F4E]">LeadCRM</span>
+      </h2>
+
+      <!-- Blue Box -->
+      <div class="mt-6 relative overflow-hidden">
+        <img
+          src="/image/extra/lead.png"
+          alt="LeadCRM Preview"
+          class="rounded-lg shadow-lg w-full"
+        />
+      </div>
+
+      <!-- Button -->
+      <div class="mt-6">
+        <a
+            href="#"
+            class="inline-block bg-[#B3FC6A] hover:bg-[#a0f05f] transition-colors text-black font-semibold py-3 px-6 rounded-lg shadow"
+          >
+            Get Started Today →
+          </a>
+      </div>
+    </div>
+
+
+    <!-- footer -->
+    <footer class="footer-bg border-t border-gray-200">
+      <div
+        class="max-w-8xl mx-auto lg:px-12 px-6 py-10 grid grid-cols-1 md:grid-cols-4 lg:grid-cols-5 gap-8"
+      >
+        <!-- Logo & Description -->
+        <div>
+          <div class="flex items-center gap-2 mb-3">
+            <img src="/image/logo.png" alt="LeadCRM Logo" class="w-44 h-16" />
+          </div>
+          <p class="text-gray-600 text-sm mb-4">
+            LeadCRM is LinkedIn integration tool for your CRM.
+          </p>
+          <div class="flex gap-3 mt-5">
+            <a href="#" class="text-[#1877F2]"
+              ><img src="/image/svg/x.svg" alt="LeadCRM Logo" class="w-8 h-8" /></i
+            ></a>
+            <a href="#" class="text-black"
+              ><img src="/image/svg/fb.svg" alt="LeadCRM Logo" class="w-8 h-8" /></i
+            ></a>
+            <a href="#" class="text-[#0A66C2]"
+              ><img src="/image/svg/lin.svg" alt="LeadCRM Logo" class="w-8 h-8" /></i
+            ></a>
+            <a href="#" class="text-[#E4405F]"
+              ><img src="/image/svg/inst.svg" alt="LeadCRM Logo" class="w-8 h-8" /></i
+            ></a>
+          </div>
+        </div>
+
+        <!-- Integrations -->
+        <div>
+          <h4 class="font-bold text-xl mb-4 text-[#090F4E]">Integrations</h4>
+          <ul class="space-y-2 text-sm text-gray-600">
+            <li>HubSpot</li>
+            <li>Salesforce</li>
+            <li>Pipedrive</li>
+            <li class="flex items-center gap-2">
+              Close.io
+              <span
+                class="bg-green-100 text-green-600 text-xs px-2 py-0.5 rounded-full"
+                >Coming Soon</span
+              >
+            </li>
+            <li class="flex items-center gap-2">
+              Insightly
+              <span
+                class="bg-green-100 text-green-600 text-xs px-2 py-0.5 rounded-full"
+                >Coming Soon</span
+              >
+            </li>
+          </ul>
+        </div>
+
+        <!-- Alternative -->
+        <div>
+          <h4 class="font-bold text-xl mb-4 text-[##090F4E]">Alternative</h4>
+          <ul class="space-y-2 text-sm text-gray-600">
+            <li>Surfe VS LeadCRM</li>
+            <li>Linkmatch Alternative</li>
+          </ul>
+        </div>
+
+        <!-- Legal -->
+        <div>
+          <h4 class="font-bold text-xl mb-4 text-[#090F4E]">Legal</h4>
+          <ul class="space-y-2 text-sm text-gray-600">
+            <li>Privacy Policy</li>
+            <li>Terms of Use</li>
+          </ul>
+        </div>
+
+        <!-- Contact Us -->
+        <div>
+          <h4 class="font-bold text-xl mb-4 text-[#090F4E]">Contact Us</h4>
+          <ul class="space-y-3 text-sm text-gray-600">
+            <li class="flex items-center gap-2">
+                <img src="/image/svg/mail.svg" alt="LeadCRM Logo" class="w-5 h-5" />
+                support@leadcrm.io</li>
+            <li class="flex items-center gap-2">
+                <img src="/image/svg/mail.svg" alt="LeadCRM Logo" class="w-5 h-5" />
+                +1 231-538-7466</li>
+            <li class="flex items-center gap-2">
+                <img src="/image/svg/help.svg" alt="LeadCRM Logo" class="w-5 h-5" />
+            Help Center</li>
+          </ul>
+          <div class="mt-4">
+            <button
+              class="flex items-center gap-2 bg-gray-900 text-white px-3 py-2 rounded-lg"
+            >
+              Available <br/>in Chrome
+              <img src="/image/svg/chrome.svg" alt="LeadCRM Logo" class="w-6 h-6" />
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom Bar -->
+      <div
+        class="border-t border-gray-300 py-4 text-center px-4 text-xs text-gray-500"
+      >
+        Disclaimer : LeadCRM is not endorsed or certified by LinkedIn. All
+        LinkedIn(tm) logos and trademarks displayed on this tool are property of
+        LinkedIn. LeadCRM is distributed AS IS. Your use of LeadCRM is at your
+        own risk.
+        <br />
+        <span class="block mt-2"
+          >Copyright © 2025 LeadCRM. All Rights Reserved.</span
+        >
+      </div>
+    </footer>
+
+    <!-- FontAwesome -->
+    <script
+      src="https://kit.fontawesome.com/a076d05399.js"
+      crossorigin="anonymous"
+    ></script>
+
+     <script src="./js/main.js" defer></script>
+     <script src="./js/script.js" defer></script>
+  </body>
+</html>

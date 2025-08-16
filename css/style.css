@@ -1,0 +1,98 @@
+@import url("https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+body {
+  font-family: "Poppins", sans-serif;
+}
+
+.navhead{
+  font-family: "Exo 2", sans-serif;
+  font-weight: 600;
+}
+
+.thousands {
+  font-family: "Exo 2", sans-serif;
+}
+.herotitle{
+  font-family: "Exo 2", sans-serif;
+  font-weight: 600;
+  color: #121212;
+}
+
+.gg{
+  font-family: "Exo 2", sans-serif;
+
+}
+.pageheader {
+  font-family: "Exo 2", sans-serif;
+  font-weight: 600;
+  color: #090f4e;
+}
+
+.footer-bg {
+  background: linear-gradient(
+    to left,
+    rgba(1, 178, 216, 0.22) 0%,
+    rgba(1, 178, 216, 0.07) 100%
+  );
+}
+
+@keyframes scroll-left {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes scroll-up {
+  0% {
+    transform: translateY(0%);
+  }
+  100% {
+    transform: translateY(-50%);
+  }
+}
+
+@keyframes scroll-down {
+  0% {
+    transform: translateY(-50%);
+  }
+  100% {
+    transform: translateY(0%);
+  }
+}
+
+@keyframes scroll-right {
+  0% {
+    transform: translateX(-50%);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
+
+.group:hover .group-hover\:block {
+  display: block;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.scroll-left {
+  animation: scroll-left 20s linear infinite;
+}
+.animate-scroll-up {
+  animation: scroll-up 30s linear infinite;
+}
+
+.animate-scroll-down {
+  animation: scroll-down 30s linear infinite;
+}
+
+.scroll-right {
+  animation: scroll-right 20s linear infinite;
+}
